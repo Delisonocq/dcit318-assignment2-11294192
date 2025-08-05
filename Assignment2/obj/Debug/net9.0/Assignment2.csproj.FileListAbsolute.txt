@@ -1,0 +1,14 @@
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\bin\Debug\net9.0\Assignment2.exe
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\bin\Debug\net9.0\Assignment2.deps.json
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\bin\Debug\net9.0\Assignment2.runtimeconfig.json
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\bin\Debug\net9.0\Assignment2.dll
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\bin\Debug\net9.0\Assignment2.pdb
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\Assignment2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\Assignment2.AssemblyInfoInputs.cache
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\Assignment2.AssemblyInfo.cs
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\Assignment2.csproj.CoreCompileInputs.cache
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\Assignment2.dll
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\refint\Assignment2.dll
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\Assignment2.pdb
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\Assignment2.genruntimeconfig.cache
+C:\Users\Delison Ocquayefio\RiderProjects\dcit318-assignment2-11294192\Assignment2\obj\Debug\net9.0\ref\Assignment2.dll
